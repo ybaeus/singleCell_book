@@ -424,7 +424,7 @@ pbmc_alzheimer_SCT.combined <- readRDS("./rds/pbmc_alzheimer_SCT_CCA.rds")
 (참고) [코드 7-13] R 환경 메모리 할당량 늘리기
 ```{r code7_13}
 # usethis 패키기 설치 및 불러오기
-Install.packages("usethis")
+install.packages("usethis")
 library(usethis)
 
 # R 메모리 할당량 늘리기
